@@ -1,1 +1,1 @@
-# xinrancc.github.io
+# [xinrancc.github.io](https://hoo.be/ysgcc)
